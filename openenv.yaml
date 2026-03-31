@@ -1,0 +1,32 @@
+name: email-triage-env
+description: AI environment for classifying and responding to customer emails
+
+observation_space:
+  type: object
+  properties:
+    email:
+      type: string
+
+action_space:
+  type: object
+  properties:
+    category:
+      type: string
+    priority:
+      type: string
+    response:
+      type: string
+
+reward_range: [0.0, 1.0]
+
+tasks:
+  - id: easy
+    description: Classify the email into correct category
+
+  - id: medium
+    description: Classify email and assign priority
+
+  - id: hard
+    description: Classify, assign priority, and generate response
+
+entry_point: env.environment:EmailEnv

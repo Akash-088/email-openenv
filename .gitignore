@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets / Env
+.env
+
+# Python build
+build/
+dist/
+*.egg-info/
+
+# Docker (optional)
+*.tar
+
+# Jupyter
+.ipynb_checkpoints/

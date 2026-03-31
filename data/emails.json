@@ -1,0 +1,80 @@
+[
+  {
+    "email": "Hi, I ordered a laptop from your website last week (Order #12345), but it arrived with a cracked screen. I need a replacement or refund ASAP. This is really disappointing.",
+    "category": "refund",
+    "priority": "high"
+  },
+  {
+    "email": "Hello, I placed an order 3 days ago and it still shows 'processing'. Can you tell me when it will be shipped?",
+    "category": "inquiry",
+    "priority": "medium"
+  },
+  {
+    "email": "I was charged twice for my recent purchase. Please check and refund the extra amount immediately.",
+    "category": "refund",
+    "priority": "high"
+  },
+  {
+    "email": "Can you help me update my shipping address? I entered the wrong one while ordering.",
+    "category": "support",
+    "priority": "medium"
+  },
+  {
+    "email": "Thanks for the quick delivery! Everything looks perfect.",
+    "category": "other",
+    "priority": "low"
+  },
+
+  {
+    "email": "Hey team, I received my order today but one item is missing from the package. The invoice shows it should be there. Can you check?",
+    "category": "support",
+    "priority": "medium"
+  },
+  {
+    "email": "My order says delivered but I haven't received anything. I checked with neighbors too. Please look into this urgently.",
+    "category": "support",
+    "priority": "high"
+  },
+  {
+    "email": "I want to cancel my order as I no longer need the product. It's still not shipped yet.",
+    "category": "refund",
+    "priority": "medium"
+  },
+  {
+    "email": "The product quality is not as expected. It's not working properly after just one day of use.",
+    "category": "refund",
+    "priority": "high"
+  },
+
+
+  {
+    "email": "Hi, not sure if this is the right place to ask, but I ordered something last week and it's still not here. Also, I might need to change the delivery address if possible.",
+    "category": "support",
+    "priority": "medium"
+  },
+  {
+    "email": "I tried contacting support earlier but didn't get any response. This is regarding my defective product. I expect better service.",
+    "category": "refund",
+    "priority": "high"
+  },
+  {
+    "email": "The item works but doesn't match the description on your website. Not sure if I should return it or keep it.",
+    "category": "inquiry",
+    "priority": "medium"
+  },
+  {
+    "email": "Hey, I accidentally ordered the wrong size. Can I exchange it?",
+    "category": "support",
+    "priority": "medium"
+  },
+  {
+    "email": "Why is my refund taking so long? It's been over 10 days already.",
+    "category": "refund",
+    "priority": "high"
+  },
+  {
+    "email": "Everything is fine, but the packaging was damaged. Just wanted to let you know.",
+    "category": "other",
+    "priority": "low"
+  }
+]
